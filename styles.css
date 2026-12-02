@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --vert: #a4f3eb;
+  --orange-clair: #feede8;
+  --orange: #ff8d68;
+  --bleu-foncé: #293356;
+  --violet-clair: #becdff;
+  --gris-clair: #cfd8ef;
+  --gris-fonce: #848ead;
+  --blanc-clair: #f1f5fe;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  height: 100vh;
+  font-family: "Manrope", sans-serif;
+}
+
+.blanc {
+  position: absolute;
+  top: 0;
+  height: 449px;
+  width: 100%;
+  border-bottom-left-radius: 191.5px;
+  background-color: var(--blanc-clair);
+}
+
+.boite {
+  position: absolute;
+  background-color: #fff;
+  padding: 50px;
+  width: 28%;
+  border: 1px solid black;
+}
+
+.svg {
+  display: flex;
+  justify-content: center;
+  margin-top: 90px;
+}
+
+.texte {
+  position: absolute;
+  top: 140px;
+}
+
+h2 {
+  font-weight: 800;
+  font-size: 28px;
+  color: var(--bleu-foncé);
+}
+.texte span {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gris-fonce);
+}
